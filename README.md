@@ -103,7 +103,7 @@ Se o código gerado for abc123:
 http://127.0.0.1:8000/abc123
 
 
-📁 Estrutura Simplificada
+
 
 <img width="527" height="349" alt="Captura de tela 2025-11-24 233044" src="https://github.com/user-attachments/assets/e264fd60-94d2-418e-bd4d-8fdb09dde7ab" />
 
